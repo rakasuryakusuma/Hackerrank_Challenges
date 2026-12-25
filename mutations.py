@@ -5,7 +5,7 @@ def mutate_string(string, position, character):
     new_list = list(string)
 
     new_list[position] = character
-    final_list = ''.joing(new_list)
+    final_list = ''.join(new_list)
     
     return final_list
 
