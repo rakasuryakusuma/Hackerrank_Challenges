@@ -4,6 +4,7 @@ def minion_game(string):
 
     kevin_scores = stuart_scores = 0
 
+#  usually, substring that start from index i == the rest of letter from index i until the end of the string
     for i in range (length):
         if string[i] in vowels:
             kevin_scores += length - i
